@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Storm's LEGO City</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      --green-dark: #0f3d2e;
+      --green-main: #1fa463;
+      --green-light: #c9f5dd;
+      --card-bg: rgba(255, 255, 255, 0.9);
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-image: url("lego-city-bg.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #1b1b1b;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.45);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      color: #9dffb3;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    header p {
+      color: #eafff3;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+      color: var(--green-main);
+      margin-top: 0;
+      border-bottom: 3px solid var(--green-main);
+      padding-bottom: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin: 8px 0;
+      font-size: 1.05rem;
+    }
+
+    .fun-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .fun-item {
+      background: var(--green-light);
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      font-weight: bold;
+      color: var(--green-dark);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #dfffe9;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="overlay">
+
+    <header>
+      <h1>🏙️ Storm's LEGO City</h1>
+      <p>Welcome to my city! This is where my LEGO world lives.</p>
+    </header>
+
+    <div class="container">
+
+      <div class="card">
+        <h2>🧱 LEGO Sets I Have</h2>
+        <ul>
+          <li>🚓 Police Station</li>
+          <li>🚒 Fire Truck</li>
+          <li>🏗️ Construction Site</li>
+          <li>🚗 City Cars</li>
+          <li>🏠 LEGO Houses</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🎁 LEGO Sets I Want</h2>
+        <ul>
+          <li>✈️ LEGO City Airport</li>
+          <li>🚆 LEGO Train</li>
+          <li>🏥 LEGO Hospital</li>
+          <li>🚢 LEGO Harbor</li>
+          <li>🚀 Space Missions</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🎮 Fun LEGO Ideas</h2>
+        <div class="fun-box">
+          <div class="fun-item">🦸 Superhero Day</div>
+          <div class="fun-item">🔥 Fire Emergency</div>
+          <div class="fun-item">🚓 Police Chase</div>
+          <div class="fun-item">🏗️ Build a New City</div>
+          <div class="fun-item">🌋 Volcano Disaster</div>
+          <div class="fun-item">👽 Alien Visit</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🧠 My LEGO Goals</h2>
+        <ul>
+          <li>Build the biggest LEGO City ever</li>
+          <li>Make stories with my figures</li>
+          <li>Design my own LEGO buildings</li>
+          <li>Add lights and moving parts</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <footer>
+      Made for Storm 💚 LEGO City Forever
+    </footer>
+
+  </div>
+</body>
+</html>
